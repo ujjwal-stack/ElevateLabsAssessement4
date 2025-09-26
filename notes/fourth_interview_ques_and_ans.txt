@@ -1,0 +1,47 @@
+TITLE: Fourth Interview Ques and Ans
+CREATED: 2025-09-26 15:58:37
+LAST_MODIFIED: 2025-09-26 15:58:37
+--------------------------------------------------
+1. Difference between FileReader and BufferedReader?
+
+FileReader reads characters directly from a file one at a time.
+
+BufferedReader wraps a FileReader and uses an internal buffer to read larger chunks, making it faster.
+
+BufferedReader also provides convenient methods like readLine().
+
+2. What is try-with-resources?
+
+A Java feature (since Java 7) to automatically close resources like files, streams, or sockets.
+
+Any class implementing AutoCloseable can be used.
+
+It prevents resource leaks and reduces boilerplate finally code.
+
+3. How to handle IOException?
+
+IOException is a checked exception, so it must be either caught using try-catch or declared with throws.
+
+Example:
+
+try { ... } catch (IOException e) { e.printStackTrace(); }
+
+
+Proper handling may include logging the error or informing the user.
+
+4. What are checked and unchecked exceptions?
+
+Checked exceptions  Compile-time checked, must be handled (e.g., IOException, SQLException).
+
+Unchecked exceptions  Runtime errors, subclasses of RuntimeException (e.g., NullPointerException).
+
+Checked are predictable, unchecked usually indicate programming bugs.
+
+5. How does file writing work in Java?
+
+Java provides classes like FileWriter, BufferedWriter, and PrintWriter.
+
+You open a file, write characters/strings, and then close it.
+
+Always ensure resources are closed (manually or with try-with-resources).
+
