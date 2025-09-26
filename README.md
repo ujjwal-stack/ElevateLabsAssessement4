@@ -78,3 +78,23 @@ java NotesApp
 
 ## 📸 Screenshots
 
+<p align="center">
+  <img src="Screenshot 2025-09-26 155225.png" alt="Notes App Main Menu" width="600"/><br/>
+  <em>📖 Main Menu of Notes Management App</em> 
+</p>
+
+---
+
+<p align="center">
+  <img src="Screenshot 2025-09-26 155953.png" alt="Notes App Main Menu" width="600"/><br/>
+  <em>📖 Create Notes in Notes Management App</em> 
+</p>
+
+---
+
+<p align="center">
+  <img src="Screenshot 2025-09-26 160013.png" alt="Notes App Main Menu" width="600"/><br/>
+  <em>📖 All Notes in Notes Management App</em> 
+</p>
+
+---
