@@ -597,9 +597,9 @@ public class NotesApp {
     }
     
     private void displayGoodbye() {
-        System.out.println("\n╔════════════════════════════════════════════════╗");
-        System.out.println("║           Thank you for using Notes App!         ║");
-        System.out.println("║              Your notes are safe!                ║");
-        System.out.println("╚══════════════════════════════════════════════════╝");
+        System.out.println("\n╔════════════════════════════════════════════=════╗");
+        System.out.println("║           Thank you for using Notes App!        ║");
+        System.out.println("║              Your notes are safe!               ║");
+        System.out.println("╚═════════════════════════════════════════════════╝");
     }
 }
